@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Bre Pierce's Portfolio</title>
         <link rel="stylesheet" type="text/css" href="styles.css">
-        <script src="main.js"></script>
+        
     </head>
     <body>
         <header>
@@ -31,24 +33,15 @@
         <section class="section" id="projects">
             <div class="project">
                 <div id="image_container">
-                    <button type="button"><</button>
-                    <img src="https://placehold.co/400x300/cccccc/969696.png?font=lato" alt="Project 1 Screenshot">
-                    <button type="button">></button>
+                    <button id="prev" type="button" onclick="prevProject()"><</button>
+                    <img id="proj" src="https://placehold.co/400x300/cccccc/969696.png?font=lato" alt="Project 1 Screenshot">
+                    <button id="next" type="button" onclick="nextProject()">></button>
                 </div>
                 
-                <p class="project_name">Project 1</p>
-                <p class="project_desc">Temporary of description of the project displayed above.</p>
+                <p id= "pj_name" class="project_name">Project 1</p>
+                <p id= "pj_desc" class="project_desc">Temporary of description of the project displayed above.</p>
             </div>
             <button type="button">Next</button>
-        
-           <!-- <div class="project" id="project_2">
-                <img src="https://placehold.co/400x300/cccccc/969696.png?font=lato" alt="Project 2 Screenshot">
-                <p class="project_desc">Project 2</p>
-            </div>
-            <div class="project" id="project_3">
-                <img src="https://placehold.co/400x300/cccccc/969696.png?font=lato" alt="Project 3 Screenshot">
-                <p class="project_desc">Project 3</p>
-            </div> -->
         </section>
 
         <!--Add contact information here (email, phone, social media links)-->
@@ -56,6 +49,8 @@
             <p>Email: bre.pierce@example.com</p>
             <p>GitHub: <a href="https://github.com/Br33z33">Br33z33</a></p>
         </section>
+        <!--External script-->
+        <script src="main.js"></script>
     </body>
     <footer>
 
