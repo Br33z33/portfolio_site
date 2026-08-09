@@ -1,31 +1,94 @@
-/*html {
+html{
     scroll-behavior: smooth;
 }
 body{
-    margin: 0;
+    margin: 0px;
     scroll-snap-type: y mandatory;
     overflow-y: scroll;
     height: 100vh;
 }
-section{
-    height: 100vh;
-    scroll-snap-align: start;
+.section{
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    font-size: 3em;
-} */
+    padding-top: 60px;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+}
+main{
+    margin: 0;
+}
+.section{
+    border: 2px solid black;
+}
+#about-me p{
+    margin: 20px;
+}
 /* navigation bar */
-
+.navbar{
+    position: fixed;
+    top: 0px;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+.navbar ul{
+    list-style-type: none;
+    background-color: black;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+.navbar a:hover{
+    background-color: red;
+}
+.navbar li{
+    padding: 5px 5px 20px 20px;
+}
 /*image styling*/
 .project{
     display: flex;
     flex-direction: column;
     justify-content: center;
     margin: auto;
-    width: 40%;
+    width: min(90%, 600px);
 }
 .project p{
     text-align: center;
 }
+
+#image_container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#proj{
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 8px;
+}
+
+#git_link{
+    text-decoration: none;
+    background-color: blue;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+    align-self: center;
+}
+
+/*Style buttons*/

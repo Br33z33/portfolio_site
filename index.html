@@ -14,7 +14,7 @@
 
         <!--Add a navigation bar here with links to different sections of the page-->
         <div id="navigation">
-            <nav>
+            <nav class="navbar">
                 <ul>
                     <li><a href="#about-me">About</a></li>
                     <li><a href="#projects">Projects</a></li>
@@ -23,36 +23,41 @@
             </nav>
         </div>
 
-        <!--Add a brief introduction about yourself here-->
-        <section class="section" id="about-me">
-            <p>Hello! My name is Bre Pierce. I'm currently a computer science student at the University of Phoenix. I'm looking forward to building my career in software engineering.</p>
-        </section>
-        <!--Button for changing sections-->
-        <!--<img src="Down.JPEG">-->
-        <!--Add a carousel here for screenshots of projects and github links-->
-        <section class="section" id="projects">
-            <div class="project">
-                <div id="image_container">
-                    <button id="prev" type="button" onclick="prevProject()"><</button>
-                    <img id="proj" src="https://placehold.co/400x300/cccccc/969696.png?font=lato" alt="Project 1 Screenshot">
-                    <button id="next" type="button" onclick="nextProject()">></button>
-                </div>
-                
-                <p id= "pj_name" class="project_name">Project 1</p>
-                <p id= "pj_desc" class="project_desc">Temporary of description of the project displayed above.</p>
-            </div>
-            <button type="button">Next</button>
-        </section>
+        <main>
+                <!--Add a brief introduction about yourself here-->
+            <section class="section" id="about-me">
+                <p>Hello! My name is Bre Pierce. I'm currently a computer science student at the University of Phoenix. I'm looking forward to building my career in software engineering.</p>
+                <p>I started making projects I see that can help with tasks from my day to day life as well as hobbies.</p>
+                <p>My current skills are in HTML, CSS, JavaScript, and Python. Im getting used to using Git just to track my progress. I'm currently trying improve and expand my knowledge of front end development, but I'm also trying to get used to other areas as well.</p>
+                <button onclick="nextSection('projects')">Next</button>
+            </section>
 
-        <!--Add contact information here (email, phone, social media links)-->
-        <section class="section" id="contact">
-            <p>Email: bre.pierce@example.com</p>
-            <p>GitHub: <a href="https://github.com/Br33z33">Br33z33</a></p>
-        </section>
+            <!--Add a carousel here for screenshots of projects and github links-->
+            <section class="section" id="projects">
+                <div class="project">
+                    <div id="image_container">
+                        <button id="prev" type="button" onclick="prevProject()"><</button>
+                        <img id="proj" src="https://placehold.co/400x300/cccccc/969696.png?font=lato" alt="Project 1 Screenshot">
+                        <button id="next" type="button" onclick="nextProject()">></button>
+                    </div>
+                    
+                    <p id= "pj_name" class="project_name"></p>
+                    <p id= "pj_desc" class="project_desc"></p>
+                    <a id= "git_link" target="_blank">See Project on GitHub</a>
+                </div>
+                 <button onclick="nextSection('contact')">Next</button>
+            </section>
+
+            <!--Add contact information here (email, phone, social media links)-->
+            <section class="section" id="contact">
+                <p>Email: bre.pierce@example.com</p>
+                <p>GitHub: <a href="https://github.com/Br33z33">Br33z33</a></p>
+            </section>
+        </main>
         <!--External script-->
         <script src="main.js"></script>
-    </body>
-    <footer>
+        <footer>
 
-    </footer>
+        </footer>
+    </body>
 </html>
